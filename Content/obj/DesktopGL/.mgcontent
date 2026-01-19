@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Profile>Reach</Profile>
+  <Platform>DesktopGL</Platform>
+  <Config />
+  <SourceFiles>
+    <File>C:/Users/rtazi/OneDrive/Desktop/Software Engineering/SoftwareEngineering_test/Content/0.png</File>
+    <File>C:/Users/rtazi/OneDrive/Desktop/Software Engineering/SoftwareEngineering_test/Content/Arial.spritefont</File>
+    <File>C:/Users/rtazi/OneDrive/Desktop/Software Engineering/SoftwareEngineering_test/Content/background_glacial_mountains.png</File>
+    <File>C:/Users/rtazi/OneDrive/Desktop/Software Engineering/SoftwareEngineering_test/Content/Bat_Sprite_Sheet.png</File>
+    <File>C:/Users/rtazi/OneDrive/Desktop/Software Engineering/SoftwareEngineering_test/Content/Brain Mole Monarch Sprite Sheet.png</File>
+    <File>C:/Users/rtazi/OneDrive/Desktop/Software Engineering/SoftwareEngineering_test/Content/coin.png</File>
+    <File>C:/Users/rtazi/OneDrive/Desktop/Software Engineering/SoftwareEngineering_test/Content/Human Baby Sprite Sheet - Guides.png</File>
+    <File>C:/Users/rtazi/OneDrive/Desktop/Software Engineering/SoftwareEngineering_test/Content/Jump1.wav</File>
+    <File>C:/Users/rtazi/OneDrive/Desktop/Software Engineering/SoftwareEngineering_test/Content/Santa - Sprite Sheet.png</File>
+    <File>C:/Users/rtazi/OneDrive/Desktop/Software Engineering/SoftwareEngineering_test/Content/slime_purple.png</File>
+    <File>C:/Users/rtazi/OneDrive/Desktop/Software Engineering/SoftwareEngineering_test/Content/world_tileset.png</File>
+  </SourceFiles>
+  <DestFiles>
+    <File>background_level2.png</File>
+    <File xsi:nil="true" />
+    <File>background_level1.png</File>
+    <File>enemy_jumper.png</File>
+    <File>enemy_flyer.png</File>
+    <File>goalBlock.png</File>
+    <File>enemy_walker.png</File>
+    <File>Jump.wav</File>
+    <File>SpriteHero.png</File>
+    <File>trapBlock.png</File>
+    <File xsi:nil="true" />
+  </DestFiles>
+</SourceFileCollection>
